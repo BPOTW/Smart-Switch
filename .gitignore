@@ -32,6 +32,10 @@ migrate_working_dir/
 .pub/
 /build/
 /coverage/
+/ARCHITECTURE.md
+/FEATURES.md
+/TIMELINE.md
+/TASKS.md
 
 # Symbolication related
 app.*.symbols
